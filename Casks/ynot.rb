@@ -1,6 +1,6 @@
 cask "ynot" do
-  version "0.7.0"
-  sha256 "2b7d5756c0ea182b534f0ec954ff2251787d13584be9a67f1aecd5c38e420ea2"
+  version "0.7.1"
+  sha256 "c2b8e5d2c10a109c644528b792b99eb8b2ac506d4b060c0d9c0f8daef686f321"
 
   url "https://github.com/james-see/ynot/releases/download/v#{version}/ynot-macos.dmg"
   name "YNOT"
