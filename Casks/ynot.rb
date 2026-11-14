@@ -1,13 +1,13 @@
 cask "ynot" do
-  version "0.7.1"
-  sha256 "c2b8e5d2c10a109c644528b792b99eb8b2ac506d4b060c0d9c0f8daef686f321"
+  version "0.7.2"
+  sha256 "0019dfc4b32d63c1392aa264aed2253c1e0c2fb09216f8e2cc269bbfb8bb49b5"
 
   url "https://github.com/james-see/ynot/releases/download/v#{version}/ynot-macos.dmg"
   name "YNOT"
   desc "Simple YouTube video and transcript downloader"
   homepage "https://james-see.github.io/ynot/"
 
-  app "ynot.app"
+  app "YNOT.app"
 
   zap trash: [
     "~/Library/Preferences/com.ynot.plist",
