@@ -7,7 +7,7 @@ cask "ynot" do
   desc "Simple YouTube video and transcript downloader"
   homepage "https://james-see.github.io/ynot/"
 
-  app "YNOT.app"
+  app "ynot.app"
 
   zap trash: [
     "~/Library/Preferences/com.ynot.plist",
