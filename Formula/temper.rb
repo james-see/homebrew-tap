@@ -11,7 +11,7 @@ class Temper < Formula
   on_macos do
     if Hardware::CPU.intel?
       url "https://github.com/james-see/temper/releases/download/v0.6.2/temper_0.6.2_darwin_amd64.tar.gz"
-      sha256 "c306a34415364eda3f2dd1847e81cbc3d49348800ba7fe352949d1261c221647"
+      sha256 "3a71a6b8d9c1f886e39e8fa5b2b93e8a7b673b7ed397e6fa3dd2d13a3b99d8e5"
 
       define_method(:install) do
         bin.install "temper"
@@ -19,7 +19,7 @@ class Temper < Formula
     end
     if Hardware::CPU.arm?
       url "https://github.com/james-see/temper/releases/download/v0.6.2/temper_0.6.2_darwin_arm64.tar.gz"
-      sha256 "5e40194e85f1593db6d927a88a07686934c94b3a6469d905a678f64992b84c0b"
+      sha256 "e96df1691ec466a0f050276fded77135fb8d95f9249c6fdfb394e68dca0b1631"
 
       define_method(:install) do
         bin.install "temper"
@@ -30,14 +30,14 @@ class Temper < Formula
   on_linux do
     if Hardware::CPU.intel? && Hardware::CPU.is_64_bit?
       url "https://github.com/james-see/temper/releases/download/v0.6.2/temper_0.6.2_linux_amd64.tar.gz"
-      sha256 "caef97a9583d8ee40b295d50b8dfcd78e56ff7d4db6f903a874b485cb09d7153"
+      sha256 "82ad2a14823d98e02e81a7fea3470657f0c3078359b64860416003f1551670ef"
       define_method(:install) do
         bin.install "temper"
       end
     end
     if Hardware::CPU.arm? && Hardware::CPU.is_64_bit?
       url "https://github.com/james-see/temper/releases/download/v0.6.2/temper_0.6.2_linux_arm64.tar.gz"
-      sha256 "0b49e3dbb17bb48268ee55bb656ea9b1c29040b564598288243ca4ac9d078236"
+      sha256 "edfe2e34479b7c5682beecc4c916ddbd8947416b28c62a4ed4ef1a9c24edd827"
       define_method(:install) do
         bin.install "temper"
       end
