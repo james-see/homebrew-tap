@@ -5,21 +5,21 @@
 class Temper < Formula
   desc "Adaptive control plane for coding agents"
   homepage "https://temper.baby"
-  version "0.6.2"
+  version "0.6.3"
   license "Apache-2.0"
 
   on_macos do
     if Hardware::CPU.intel?
-      url "https://github.com/james-see/temper/releases/download/v0.6.2/temper_0.6.2_darwin_amd64.tar.gz"
-      sha256 "17c44598d38aac207fcee07df4bfad1f95260bb78e8d69dbee24a63919d546f1"
+      url "https://github.com/james-see/temper/releases/download/v0.6.3/temper_0.6.3_darwin_amd64.tar.gz"
+      sha256 "9236f4505b8f56102c274ba0c7cbaac21c713378b86435a3983b6d73f3088ae2"
 
       define_method(:install) do
         bin.install "temper"
       end
     end
     if Hardware::CPU.arm?
-      url "https://github.com/james-see/temper/releases/download/v0.6.2/temper_0.6.2_darwin_arm64.tar.gz"
-      sha256 "f18366b66311b77967e33df4da306afe977233b9bb26516870e2e71ccc4031b9"
+      url "https://github.com/james-see/temper/releases/download/v0.6.3/temper_0.6.3_darwin_arm64.tar.gz"
+      sha256 "18d35c0dc6202148bed28a2d2d84f5fe2ca9c8670a59cfab1ea14108e9079a73"
 
       define_method(:install) do
         bin.install "temper"
@@ -29,15 +29,15 @@ class Temper < Formula
 
   on_linux do
     if Hardware::CPU.intel? && Hardware::CPU.is_64_bit?
-      url "https://github.com/james-see/temper/releases/download/v0.6.2/temper_0.6.2_linux_amd64.tar.gz"
-      sha256 "1c111a11e2920e322ca4925215c3580c534accd74ffbc9939c1cc266fd0fa6ee"
+      url "https://github.com/james-see/temper/releases/download/v0.6.3/temper_0.6.3_linux_amd64.tar.gz"
+      sha256 "cb55332b9fd23c682cc718a28bc5168719d69a86b7468351080f6063b1c889ae"
       define_method(:install) do
         bin.install "temper"
       end
     end
     if Hardware::CPU.arm? && Hardware::CPU.is_64_bit?
-      url "https://github.com/james-see/temper/releases/download/v0.6.2/temper_0.6.2_linux_arm64.tar.gz"
-      sha256 "dca6323d24e03cebe29cba94835173560dcd9c717b6a6dcc9e53e787f1374e98"
+      url "https://github.com/james-see/temper/releases/download/v0.6.3/temper_0.6.3_linux_arm64.tar.gz"
+      sha256 "f4bd8ea385f32e1591bdd06b0ff64e2e1e7d992f812eac82137b4c8b0c94222a"
       define_method(:install) do
         bin.install "temper"
       end
